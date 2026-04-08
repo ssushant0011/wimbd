@@ -5,4 +5,4 @@ bettermap
 more_itertools
 
 tensorflow
-protobuf<3.21.0
+protobuf<7.35.0
